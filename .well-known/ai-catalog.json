@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "name": "research-brief",
+  "description": "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Каждое утверждение проверяется двумя независимыми способами; совпавшие ",
+  "servers": [
+    {
+      "name": "io.github.Stason1985/research-brief",
+      "description": "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Каждое утверждение проверяется двумя независимыми способами; совпавшие ",
+      "version": "0.1.0",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "research-brief-spru",
+          "version": "0.1.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://spru-skills-mcp.spru.run/mcp/research-brief/mcp"
+        }
+      ]
+    }
+  ]
+}

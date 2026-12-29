@@ -1,0 +1,24 @@
+{
+  "name": "research-brief",
+  "version": "0.1.0",
+  "description": "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Каждое утверждение проверяется двумя независимыми способами; совпавшие ",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/research-brief",
+  "license": "MIT",
+  "keywords": [
+    "research-brief",
+    "research",
+    "brief",
+    "dossier",
+    "fact-check",
+    "досье",
+    "проверка",
+    "источники"
+  ],
+  "skills": [
+    "./skills/research-brief"
+  ]
+}

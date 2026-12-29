@@ -1,0 +1,39 @@
+{
+  "name": "research-brief-spru",
+  "version": "0.1.0",
+  "description": "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Каждое утверждение проверяется двумя независимыми способами; совпавшие ",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "research-brief",
+    "research",
+    "brief",
+    "dossier",
+    "fact-check",
+    "досье",
+    "проверка",
+    "источники"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/research-brief/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/research-brief.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "research-brief-spru": "skills/research-brief/scripts/research-brief.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
