@@ -19,7 +19,7 @@ npx -y skills add Stason1985/research-brief
 - CLI: `python3 skills/research-brief/scripts/research-brief.py --help`
 - Оффлайн-демо: `python3 skills/research-brief/scripts/research-brief.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/research-brief/mcp`
-- npm: `npx -y research-brief-spru`
+- npm: `npx -y @szhmi/research-brief-spru` (имя без области `research-brief-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
