@@ -21,6 +21,12 @@ npx -y skills add Stason1985/research-brief
 - MCP: `https://spru-skills-mcp.spru.run/mcp/research-brief/mcp`
 - npm: `npx -y research-brief-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/research-brief/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `research_brief_run, research_brief_demo, research_brief_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
